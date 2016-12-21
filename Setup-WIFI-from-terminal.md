@@ -1,0 +1,1 @@
+From [here](https://bbs.nextthing.co/t/headless-no-screen-setup-for-wifi-and-vnc/1992)
