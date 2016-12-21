@@ -1,3 +1,6 @@
+from ([here](https://bbs.nextthing.co/t/setting-up-chip-as-a-headless-server-with-minimal-tools/1505))
+
+
 1. Flash Chip with HEADLESS system
 2. Remove jumper between FEL and GND
 3. Connect CHIP directly to computer with USB; wait til it's done booting (LED flashes beep-beep)
