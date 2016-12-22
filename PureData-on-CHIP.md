@@ -1,0 +1,1 @@
+Install PureData with apt-get: https://puredata.info/docs/faq/debian
