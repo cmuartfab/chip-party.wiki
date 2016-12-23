@@ -18,6 +18,9 @@ list all available networks
 `nmcli device wifi connect '(your wifi network name/SSID)' password '(your wifi password)' ifname wlan0`:
 connect to a wifi network; will reconnect to it on reboot
 
+in our case with network called "Chipchestra" with password "jengajenga", it would be:
+`nmcli device wifi connect 'Chipchestra' password 'jengajenga' ifname wlan0`
+
 # Samba setup
 First:
 `sudo apt-get samba samba-common-bin`
