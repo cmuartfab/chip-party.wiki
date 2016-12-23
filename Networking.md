@@ -71,18 +71,20 @@ Then enter a password (consider "chipchip")
 1. create a new file:  
 `sudo vi /etc/systemd/system/tightvncserver.service`
 2. add this to the file:  
-`[Unit]`
-`Description=TightVNC remote desktop server`
-`After=sshd.service`
+```
+[Unit]
+Description=TightVNC remote desktop server
+After=sshd.service
  
-`[Service]`
-`Type=dbus`
-`ExecStart=/usr/bin/tightvncserver :1`
-`User=chip`
-`Type=forking`
-
-`[Install]`
-`WantedBy=multi-user.target`  
+[Service]
+Type=dbus
+ExecStart=/usr/bin/tightvncserver :1
+User=pi
+Type=forking
+ 
+[Install]
+WantedBy=multi-user.target
+```
 3.  Make file owned by 'root' user, and executable:
 `sudo chown root:root /etc/systemd/system/tightvncserver.service`
 `sudo chmod 755 /etc/systemd/system/tightvncserver.service`
