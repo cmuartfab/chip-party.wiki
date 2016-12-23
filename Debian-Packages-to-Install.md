@@ -1,8 +1,9 @@
-first:
+# first
 
 `sudo apt-get update`
 
-then, run these `sudo apt-get` with the following packages:
+# then
+run these `sudo apt-get` with the following packages:
 
 # for PureData
 `puredata`
