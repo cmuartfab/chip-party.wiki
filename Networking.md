@@ -15,8 +15,8 @@ First:
 `sudo apt-get samba samba-common-bin`
 
 Then:
-## Create a folder to share; as root, do
-'sudo mkdir -m 1777 /root/samba-share'
+## Create a folder to share; here, a subfolder of the 'root' folder:
+`sudo mkdir -m 1777 /root/samba-share`
 
 ## Add a shared folder
 - Edit `/etc/samba/smb.conf`
