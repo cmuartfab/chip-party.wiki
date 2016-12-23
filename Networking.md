@@ -1,10 +1,12 @@
 # Connect to CHIP over USB
+Use this to connect to your chip for the first time, before networking is setup:  
 1. connect chip to computer with USB
 2. open terminal on computer, and run `ls /dev/tty*`
 3. look for the item that has a name that's different than the others (!), usually `tty.usbmodem...`
 4. in computer's terminal, type 'screen /dev/tty.usbmodem...', where the 'tty.usbmodem...' is whatever you saw in step 3.
 
 # WIFI setup from terminal
+Use this to setup wireless networking on your chip with the built-in wifi:  
 *NOTE: don't mess with `/etc/network/interfaces` like it says [here](https://bbs.nextthing.co/t/headless-no-screen-setup-for-wifi-and-vnc/1992).*  
 
 Instead use the NetworkManager from command-line:
@@ -24,6 +26,8 @@ in our case with network called "Chipchestra" with password "jengajenga", it wou
 `nmcli device wifi connect 'Chipchestra' password 'jengajenga' ifname wlan0`
 
 # Samba setup
+Use this to install Samba server on the chip, so that you can connect to it from a computer for file transfers and such.
+
 First:
 `sudo apt-get samba samba-common-bin`
 
@@ -46,3 +50,8 @@ Then:
 - restart samba with `service smbd restart`
 - create a samba user
 `smbpasswd -a root`
+
+## Finally:
+- on OS X, switch to finder, press Command-K (Connect to Server), and enter:
+`smb://192.168.1.100` (change IP address to the IP address of your chip)
+- login using the samba username and password you created above
