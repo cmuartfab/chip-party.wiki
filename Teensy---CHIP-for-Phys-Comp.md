@@ -1,3 +1,8 @@
+# Introduction
+There are several ways to get sensors (buttons, knobs, etc.) into the CHIP.  [This wiki page](https://github.com/cmuartfab/chip-party/wiki/Physical-Computing-on-CHIP) documents some of those ways. One of the easiest and fastest ways it to connect a micro-controller to the CHIP with USB, and make the micro-controller act as a MIDI device.  Teensy micro-controllers can do that very well.
+
+# Installation
+
 1. Put together this circuit with a Teensy LC:
 ![Teensy Breadbaord](https://github.com/cmuartfab/chip-party/raw/master/Teensy-MIDI/Arduino%20Sketch/teensy-midi-breadboard.jpg)
 
