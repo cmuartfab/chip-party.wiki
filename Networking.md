@@ -18,7 +18,7 @@ First:
 
 Then:
 ## Create a folder to share; here, a subfolder of the 'root' folder:
-`sudo mkdir -m 1777 /root/samba-share`
+`sudo mkdir -m 1777 /samba-share`
 
 ## Add a shared folder
 - Edit `/etc/samba/smb.conf`
@@ -27,7 +27,7 @@ Then:
 
 `[samba-share]`
   `comment = Samba share`
-  `path = /root/samba-share`
+  `path = /samba-share`
   `browseable = yes`
   `read only = no`
 
