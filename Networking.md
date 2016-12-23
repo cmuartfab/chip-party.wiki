@@ -1,3 +1,9 @@
+# Connect to CHIP over USB
+1. connect chip to computer with USB
+2. open terminal on computer, and run `ls /dev/tty*`
+3. look for the item that has a name that's different than the others (!), usually `tty.usbmodem...`
+4. in computer's terminal, type 'screen /dev/tty.usbmodem...', where the 'tty.usbmodem...' is whatever you saw in step 3.
+
 # WIFI setup from terminal
 *NOTE: don't mess with `/etc/network/interfaces` like it says [here](https://bbs.nextthing.co/t/headless-no-screen-setup-for-wifi-and-vnc/1992).*  
 
