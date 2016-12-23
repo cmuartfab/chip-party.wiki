@@ -68,9 +68,9 @@ Use this to interact with your CHIP's x-windows/GUI, without a dedicated mouse/k
 Then enter a password (consider "chipchip")
 
 ## Third: Configure auto-startup of tightVNC
-1. create a new file:  
+- create a new file:  
 `sudo vi /etc/systemd/system/tightvncserver.service`
-2. add this to the file:  
+- add this to the file:  
 ```
 [Unit]
 Description=TightVNC remote desktop server
@@ -85,14 +85,19 @@ Type=forking
 [Install]
 WantedBy=multi-user.target
 ```
-3. Make file owned by 'root' user, and executable:
+- Make file owned by 'root' user, and executable:
 ```
 sudo chown root:root /etc/systemd/system/tightvncserver.service
 sudo chmod 755 /etc/systemd/system/tightvncserver.service
 ```
-4. Start vnc server and test:  
-`vncserver -geometry 1024x768 -depth 24`
+- Start vnc server and test:  
+`vncserver`
 
-5. connect from OS X by switching to the finder, press Command-K (Connect to Server), enter:
+## Other things you may want to do
+- connect from OS X by switching to the finder, press Command-K (Connect to Server), enter:
 `vnc://192.168.1.100:5901`  and enter your selected password
 
+- see what vnc desktops are active:
+`sudo ps -x | grep vnc`
+
+- kill a vnc desktop if you want to
