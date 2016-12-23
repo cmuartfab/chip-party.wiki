@@ -86,8 +86,10 @@ Type=forking
 WantedBy=multi-user.target
 ```
 3.  Make file owned by 'root' user, and executable:
-`sudo chown root:root /etc/systemd/system/tightvncserver.service`
-`sudo chmod 755 /etc/systemd/system/tightvncserver.service`
+```
+sudo chown root:root /etc/systemd/system/tightvncserver.service
+sudo chmod 755 /etc/systemd/system/tightvncserver.service
+```
 4.  Start vnc server and test:  
 `sudo systemctl start tightvncserver.service`
 
