@@ -55,3 +55,37 @@ Then:
 - on OS X, switch to finder, press Command-K (Connect to Server), and enter:
 `smb://192.168.1.100` (change IP address to the IP address of your chip)
 - login using the samba username and password you created above
+
+# TightVNC Setup
+Use this to interact with your CHIP's x-windows/GUI, without a dedicated mouse/keyboard attached to the chip
+
+## First: Install TightVNC
+`sudo apt-get update`
+`sudo apt-get install tightvncserver`
+
+## Second: Start Server and Configure Password
+`/usr/bin/tightvncserver`
+Then enter a password (consider "chipchip")
+
+## Third: Configure auto-startup of tightVNC
+1. create a new file:  
+`sudo vi /etc/systemd/system/tightvncserver.service`
+2. add this to the file:
+`[Unit]`
+`Description=TightVNC remote desktop server`
+`After=sshd.service`
+ 
+`[Service]`
+`Type=dbus`
+`ExecStart=/usr/bin/tightvncserver :1`
+`User=chip`
+`Type=forking`
+
+`[Install]`
+`WantedBy=multi-user.target`  
+3.  Make file owned by 'root' user, and executable:
+`sudo chown root:root /etc/systemd/system/tightvncserver.service`
+`sudo chmod 755 /etc/systemd/system/tightvncserver.service`
+4.  Start vnc server and test:  
+`sudo systemctl start tightvncserver.service`
+
