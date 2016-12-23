@@ -9,18 +9,18 @@
 
 Instead use the NetworkManager from command-line:
 
-list all connections:
+list all connections:  
 `sudo nmcli co`
 
-list all available networks
+list all available networks:  
 `nmcli device wifi list`
 
-connect to a wifi network; will reconnect to it on reboot:
+connect to a wifi network; will reconnect to it on reboot:  
 `nmcli device wifi connect '(your wifi network name/SSID)' password '(your wifi password)' ifname wlan0`:
 
 
 
-in our case with network called "Chipchestra" with password "jengajenga", it would be:
+in our case with network called "Chipchestra" with password "jengajenga", it would be:  
 `nmcli device wifi connect 'Chipchestra' password 'jengajenga' ifname wlan0`
 
 # Samba setup
