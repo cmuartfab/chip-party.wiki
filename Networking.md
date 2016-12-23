@@ -79,7 +79,7 @@ After=sshd.service
 [Service]
 Type=dbus
 ExecStart=/usr/bin/tightvncserver :1
-User=pi
+User=chip
 Type=forking
  
 [Install]
