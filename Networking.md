@@ -29,7 +29,7 @@ in our case with network called "Chipchestra" with password "jengajenga", it wou
 Use this to install Samba server on the chip, so that you can connect to it from a computer for file transfers and such.
 
 First:
-`sudo apt-get samba samba-common-bin`
+`sudo apt-get install samba samba-common-bin`
 
 Then:
 ## Create a folder to share; here, a subfolder of the 'root' folder:
