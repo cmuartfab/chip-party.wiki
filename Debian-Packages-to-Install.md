@@ -5,7 +5,7 @@
 # then
 run these `sudo apt-get` with the following packages:
 
-# for PureData
+## for PureData
 `puredata`
 `pd-comport`
 `pd-zexy`
