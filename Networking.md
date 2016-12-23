@@ -16,7 +16,7 @@ list all available networks:
 `nmcli device wifi list`
 
 connect to a wifi network; will reconnect to it on reboot:  
-`nmcli device wifi connect '(your wifi network name/SSID)' password '(your wifi password)' ifname wlan0`:
+`nmcli device wifi connect '(your wifi network name/SSID)' password '(your wifi password)' ifname wlan0`
 
 
 
