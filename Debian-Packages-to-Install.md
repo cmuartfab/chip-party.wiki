@@ -51,7 +51,6 @@ run these `sudo apt-get` with the following packages:
 ## for networking
 `samba`
 `dnsutils`
-`netatalk`
 `avahi-daemon`
 `tightvncserver`
 `ntpdate`
