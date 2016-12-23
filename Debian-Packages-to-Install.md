@@ -13,7 +13,7 @@ run these `sudo apt-get` with the following packages:
 `pd-list-abs`
 `pd-osc`
 
-# for CHIP_IO / Physical Computing
+## for CHIP_IO / Physical Computing
 `git `
 `build-essential `
 `python-dev `
@@ -21,7 +21,7 @@ run these `sudo apt-get` with the following packages:
 `lex `
 `bison`
 
-#for programming/compiling
+## for programming/compiling
 `unison`
 `emacs`
 `gcc`
@@ -48,7 +48,7 @@ run these `sudo apt-get` with the following packages:
 `arduino`
 `libtool`
 
-# for networking
+## for networking
 `samba`
 `dnsutils`
 `netatalk`
@@ -56,5 +56,5 @@ run these `sudo apt-get` with the following packages:
 `tightvncserver`
 `ntpdate`
 
-# else
+## else
 `imagemagick`
