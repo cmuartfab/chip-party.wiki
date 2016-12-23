@@ -50,6 +50,7 @@ run these `sudo apt-get` with the following packages:
 
 ## for networking
 `samba`
+`samba-common-bin`
 `dnsutils`
 `avahi-daemon`
 `tightvncserver`
