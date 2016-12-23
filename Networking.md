@@ -70,7 +70,7 @@ Then enter a password (consider "chipchip")
 ## Third: Configure auto-startup of tightVNC
 1. create a new file:  
 `sudo vi /etc/systemd/system/tightvncserver.service`
-2. add this to the file:
+2. add this to the file:  
 `[Unit]`
 `Description=TightVNC remote desktop server`
 `After=sshd.service`
