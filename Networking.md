@@ -91,5 +91,8 @@ sudo chown root:root /etc/systemd/system/tightvncserver.service
 sudo chmod 755 /etc/systemd/system/tightvncserver.service
 ```
 4. Start vnc server and test:  
-`sudo systemctl start tightvncserver.service`
+`vncserver -geometry 1024x768 -depth 24`
+
+5. connect from OS X by switching to the finder, press Command-K (Connect to Server), enter:
+`vnc://192.168.1.100:5901`  and enter your selected password
 
