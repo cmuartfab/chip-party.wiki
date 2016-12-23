@@ -1,0 +1,35 @@
+# WIFI setup from terminal
+DON'T mess with `/etc/network/interfaces` like it says [here](https://bbs.nextthing.co/t/headless-no-screen-setup-for-wifi-and-vnc/1992).  Instead use the NetworkManager from command-line:
+
+`sudo nmcli co`: 
+list all connections
+
+`nmcli device wifi list`:
+list all available networks
+
+`nmcli device wifi connect '(your wifi network name/SSID)' password '(your wifi password)' ifname wlan0`:
+connect to a wifi network; will reconnect to it on reboot
+
+# Samba setup
+First:
+`sudo apt-get samba samba-common-bin`
+
+Then:
+## Create a folder to share; as root, do
+'sudo mkdir -m 1777 /root/samba-share'
+
+## Add a shared folder
+- Edit `/etc/samba/smb.conf`
+- Find "Share Definitions" near bottom
+- Add:
+
+`[samba-share]`
+  `comment = Samba share`
+  `path = /root/samba-share`
+  `browseable = yes`
+  `read only = no`
+
+- run `testparm ` to see the samba shares
+- restart samba with `service smbd restart`
+- create a samba user
+`smbpasswd -a root`
