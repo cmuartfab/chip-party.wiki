@@ -40,12 +40,13 @@ Then:
 - Find "Share Definitions" near bottom
 - Add:
 
-`[samba-share]`
-  `comment = Samba share`
-  `path = /samba-share`
-  `browseable = yes`
-  `read only = no`
-
+```
+[samba-share]
+  comment = Samba share
+  path = /samba-share
+  browseable = yes
+  read only = no
+```
 - run `testparm ` to see the samba shares
 - restart samba with `service smbd restart`
 - create a samba user
