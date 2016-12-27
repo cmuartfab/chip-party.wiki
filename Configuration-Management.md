@@ -5,10 +5,10 @@ Good RPi Ansible Example: https://github.com/Condla/ansible-playground/tree/mast
 Good Ansible tutorial: https://serversforhackers.com/an-ansible-tutorial
 
 # Before starting
-Set up password-less ssh like [https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md](this) or [http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id/](this)
+Set up password-less ssh like [this](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md) or [this](http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id/)
 
 Helps to install ssh-copy-id with brew:
-`rew install ssh-copy-id`
+`brew install ssh-copy-id`
 
 # Install Ansible
 `brew install ansible`
