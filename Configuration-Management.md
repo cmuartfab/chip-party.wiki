@@ -31,11 +31,11 @@ Execute playbook for all hosts:
 `ansible-playbook playbook.yml`
 
 Execute shell command on all hosts:  
-`ansible all -s -m shell -a 'ls -l'`
+`ansible chipchestra -s -m shell -a 'ls -l'`
 
 Use RSync to synchronize a folder on the controller computer with one on remote hosts:
 ```
-ansible all -m synchronize -a "src=/Users/ali/Documents/Development/chip-party/chip-ansible/files/pd-patches dest=/samba-share/pd-patches
+ansible chipchestra -m synchronize -a "src=/Users/ali/Documents/Development/chip-party/chip-ansible/files/pd-patches dest=/samba-share/"
 ```
 
 Copy local folder from controller computer to all hosts in "chipchestra" group (does it work?):
