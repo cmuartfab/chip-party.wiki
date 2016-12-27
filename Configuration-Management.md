@@ -6,12 +6,15 @@ Some additional references:
 - [Good Ansible tutorial] (https://serversforhackers.com/an-ansible-tutorial)
 
 # Before starting
-Set up password-less ssh like [this](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md) or [this](http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id/)
+1. Set up password-less ssh like [this](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md) or [this](http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id/)
 
-Helps to install ssh-copy-id with brew:  
+2. install ssh-copy-id with brew:  
 `brew install ssh-copy-id`
 
-# Install Ansible
+3. Copy your public ssh key (from the controller computer) to all hosts, one by one:
+`ssh-copy-id root@192.168.1.104`
+
+4. Install Ansible
 `brew install ansible`
 
 # Set up the hosts (i.e. the CHIPS):
