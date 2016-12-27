@@ -8,7 +8,7 @@ Some additional references:
 # Before starting
 Set up password-less ssh like [this](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md) or [this](http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id/)
 
-Helps to install ssh-copy-id with brew:
+Helps to install ssh-copy-id with brew:  
 `brew install ssh-copy-id`
 
 # Install Ansible
