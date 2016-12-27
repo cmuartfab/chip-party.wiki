@@ -4,6 +4,9 @@
 Good RPi Ansible Example: https://github.com/Condla/ansible-playground/tree/master/raspbian-bootstrap
 Good Ansible tutorial: https://serversforhackers.com/an-ansible-tutorial
 
+# Install Ansible:
+`brew install ansible`
+
 # Usefule Ansible Commands:
 
 Ping all servers in "Chipchestra" group:  
