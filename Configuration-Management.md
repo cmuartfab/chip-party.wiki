@@ -11,7 +11,7 @@ Some additional references:
 2. install ssh-copy-id with brew:  
 `brew install ssh-copy-id`
 
-3. Copy your public ssh key (from the controller computer) to all hosts, one by one:
+3. Copy your public ssh key (from the controller computer) to all hosts, one by one:  
 `ssh-copy-id root@192.168.1.104`
 
 4. Install Ansible
