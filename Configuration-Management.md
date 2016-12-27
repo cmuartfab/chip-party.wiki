@@ -26,7 +26,7 @@ chip4 ansible_ssh_host=192.168.1.104 ansible_ssh_user=root ansible_ssh_pass=chip
 ```
 This creates a "group" called `chipchestra` with two hosts called `chip1` and `chip4`; IP address and login credentials follow
 
-# Try Ansible Ad-Hoc Commands:
+# Using Ansible Ad-Hoc Commands:
 
 Ping all servers in "Chipchestra" group:  
 `ansible chipchestra -m ping`
@@ -39,5 +39,6 @@ Use RSync to synchronize a folder on the controller computer with one on remote 
 ansible chipchestra -m synchronize -a "src=/Users/ali/Documents/Development/chip-party/chip-ansible/files/pd-patches dest=/samba-share/"
 ```
 
-# Run a complete Ansible Playbook
+# Using Ansible Playbooks
+Run a playbook from the controller computer:  
 `ansible-playbook playbook.yml`
