@@ -1,8 +1,9 @@
 # Intro
 [Ansible](https://www.ansible.com/quick-start-video) seems to be the right way to do this.
 
-Good RPi Ansible Example: https://github.com/Condla/ansible-playground/tree/master/raspbian-bootstrap
-Good Ansible tutorial: https://serversforhackers.com/an-ansible-tutorial
+Some additional references:
+- (https://github.com/Condla/ansible-playground/tree/master/raspbian-bootstrap)[Good RPi Ansible Example] 
+- (https://serversforhackers.com/an-ansible-tutorial)[Good Ansible tutorial] 
 
 # Before starting
 Set up password-less ssh like [this](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md) or [this](http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id/)
