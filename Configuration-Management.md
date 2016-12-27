@@ -27,4 +27,4 @@ Execute shell command on all hosts:
 `ansible all -s -m shell -a 'ls -l'`
 
 Copy local folder from controller computer to all hosts in "chipchestra" group:
-`ansible chipchestra -m file -a "src=/Users/ali/Documents/Development/chip-party/chip-ansible/files/pd-patches dest=/samba-share/"`
+```ansible chipchestra -m file -a "src=/Users/ali/Documents/Development/chip-party/chip-ansible/files/pd-patches dest=/samba-share/"```
