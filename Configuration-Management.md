@@ -17,7 +17,10 @@ chip4 ansible_ssh_host=192.168.1.104 ansible_ssh_user=root ansible_ssh_pass=chip
 This creates a "group" called `chipchestra` with two hosts called `chip1` and `chip4`; IP address and login credentials follow
 
 # Before starting
-Set up password-less ssh like [https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md](this)
+Set up password-less ssh like [https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md](this) or [http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id/](this)
+
+Helps to install ssh-copy-id with brew:
+`rew install ssh-copy-id`
 
 
 # Usefule Ansible Commands:
