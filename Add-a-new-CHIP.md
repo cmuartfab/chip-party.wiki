@@ -12,12 +12,12 @@ We het up password-less ssh like [this](https://www.raspberrypi.org/documentatio
 `ssh-keygen -t rsa`  
 
 If you see two files called "id_rsa" when you run:
-`ls -l ~/.ssh`
+`ls -l ~/.ssh`  
 
 - Copy your public ssh key (from the controller computer) to all hosts, one by one; easiest way is to install ssh-copy-id with brew and run it:   
 
-`brew install ssh-copy-id`
-`ssh-copy-id root@192.168.1.104`
+`brew install ssh-copy-id`  
+`ssh-copy-id root@192.168.1.104`  
 
 - Install Ansible
 `brew install ansible`
