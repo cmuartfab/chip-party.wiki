@@ -11,9 +11,11 @@ We het up password-less ssh like [this](https://www.raspberrypi.org/documentatio
 1. Generate ssh keys if you don't have them.  If you see two files called "id_rsa" when you run:
 `ls -l ~/.ssh`
 
-2. install ssh-copy-id with brew:  
-`brew install ssh-copy-id`
-
+2. Copy your public key to the Chip; easiest way is to install ssh-copy-id with brew and run it:   
+```
+brew install ssh-copy-id
+ssh-copy-id
+```
 3. Copy your public ssh key (from the controller computer) to all hosts, one by one:  
 `ssh-copy-id root@192.168.1.104`
 
