@@ -28,10 +28,10 @@ NOTE: don't mess with /etc/network/interfaces like it says some places on the ne
 
 ## Connect to CHIP over USB  
 Use this to connect to your chip for the first time, before networking is setup:  
-1. connect chip to computer with USB  
-2. open terminal on computer, and run `ls /dev/tty*`  
-3. look for the item that has a name that's different than the others (!), usually `tty.usbmodem...`  
-4. in computer's terminal, type 'screen /dev/tty.usbmodem...', where the 'tty.usbmodem...' is whatever you saw in step 3.  
+- connect chip to computer with USB;  Important to use a "good" USB cable, not one that's only for charging.
+- open terminal on computer, and run `ls /dev/tty*`  
+- look for the item that has a name that's different than the others (!), usually `tty.usbmodem...`  
+- in computer's terminal, type 'screen /dev/tty.usbmodem...', where the 'tty.usbmodem...' is whatever you saw in step 3.  
 
 ## Configure CHIP for your wifi network
 
