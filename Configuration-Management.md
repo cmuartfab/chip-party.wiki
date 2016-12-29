@@ -6,7 +6,10 @@ Some additional references:
 - [Good Ansible tutorial] (https://serversforhackers.com/an-ansible-tutorial)
 
 # Before starting
-1. Set up password-less ssh like [this](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md) or [this](http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id/)
+We het up password-less ssh like [this](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md) or [this](http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id/).  The process involves:
+
+1. Generate ssh keys if you don't have them.  If you see two files called "id_rsa" when you run:
+`ls -l ~/.ssh`
 
 2. install ssh-copy-id with brew:  
 `brew install ssh-copy-id`
