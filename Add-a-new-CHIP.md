@@ -19,8 +19,35 @@ We het up password-less ssh like [this](https://www.raspberrypi.org/documentatio
 3. Install Ansible
 `brew install ansible`
 
+# Configure Chip to Connect to network
+Use this to setup wireless networking on your chip with the built-in wifi:
+NOTE: don't mess with /etc/network/interfaces like it says here.
+
+## Connect to CHIP over USB
+Use this to connect to your chip for the first time, before networking is setup:  
+1. connect chip to computer with USB  
+2. open terminal on computer, and run `ls /dev/tty*`  
+3. look for the item that has a name that's different than the others (!), usually `tty.usbmodem...`  
+4. in computer's terminal, type 'screen /dev/tty.usbmodem...', where the 'tty.usbmodem...' is whatever you saw in step 3.  
+
+## Configure CHIP for your wifi network
+
+1. list all connections:
+sudo nmcli co
+
+2. list all available networks:
+nmcli device wifi list
+
+3. connect to a wifi network; will reconnect to it on reboot:
+nmcli device wifi connect '(your wifi network name/SSID)' password '(your wifi password)' ifname wlan0
+
+in our case with network called "Chipchestra" with password "jengajenga", it would be:
+nmcli device wifi connect 'Chipchestra' password 'jengajenga' ifname wlan0
+
+
+
 # Set up the hosts (i.e. the CHIPS):
-Edit the file called "hosts" to add the following:
+Edit the file called "hosts" to your new chip
 ```
 [chipchestra]
 chip1 ansible_ssh_host=192.168.1.101 ansible_ssh_user=root ansible_ssh_pass=chip host_key_checking=false
