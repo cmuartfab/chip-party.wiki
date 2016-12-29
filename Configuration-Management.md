@@ -11,15 +11,13 @@ We het up password-less ssh like [this](https://www.raspberrypi.org/documentatio
 1. Generate ssh keys if you don't have them.  If you see two files called "id_rsa" when you run:
 `ls -l ~/.ssh`
 
-2. Copy your public key to the Chip; easiest way is to install ssh-copy-id with brew and run it:   
+2. Copy your public ssh key (from the controller computer) to all hosts, one by one; easiest way is to install ssh-copy-id with brew and run it:   
 ```
 brew install ssh-copy-id
-ssh-copy-id
+ssh-copy-id root@192.168.1.1
 ```
-3. Copy your public ssh key (from the controller computer) to all hosts, one by one:  
-`ssh-copy-id root@192.168.1.104`
 
-4. Install Ansible
+3. Install Ansible
 `brew install ansible`
 
 # Set up the hosts (i.e. the CHIPS):
