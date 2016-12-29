@@ -20,10 +20,10 @@ We het up password-less ssh like [this](https://www.raspberrypi.org/documentatio
 `brew install ansible`
 
 # Configure Chip to Connect to network
-Use this to setup wireless networking on your chip with the built-in wifi:
-NOTE: don't mess with /etc/network/interfaces like it says here.
+To setup wifi, we have to first connect to the CHIP over USB, and tell it what network to use.  
+NOTE: don't mess with /etc/network/interfaces like it says some places on the net..
 
-## Connect to CHIP over USB
+## Connect to CHIP over USB  
 Use this to connect to your chip for the first time, before networking is setup:  
 1. connect chip to computer with USB  
 2. open terminal on computer, and run `ls /dev/tty*`  
