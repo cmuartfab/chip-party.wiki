@@ -8,18 +8,18 @@ Some additional references:
 # Before starting
 We het up password-less ssh like [this](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md) or [this](http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id/).  The process involves:
 
-1. Generate ssh keys if you don't have them:  
+- Generate ssh keys if you don't have them:  
 `ssh-keygen -t rsa`  
 
 If you see two files called "id_rsa" when you run:
 `ls -l ~/.ssh`
 
-2. Copy your public ssh key (from the controller computer) to all hosts, one by one; easiest way is to install ssh-copy-id with brew and run it:   
+- Copy your public ssh key (from the controller computer) to all hosts, one by one; easiest way is to install ssh-copy-id with brew and run it:   
 
 `brew install ssh-copy-id`
 `ssh-copy-id root@192.168.1.104`
 
-3. Install Ansible
+- Install Ansible
 `brew install ansible`
 
 # Configure Chip to Connect to network
@@ -35,17 +35,17 @@ Use this to connect to your chip for the first time, before networking is setup:
 
 ## Configure CHIP for your wifi network
 
-1. list all connections:
-sudo nmcli co
+- list all connections:  
+`sudo nmcli co`
 
-2. list all available networks:
-nmcli device wifi list
+- list all available networks:  
+`nmcli device wifi list`
 
-3. connect to a wifi network; will reconnect to it on reboot:
-nmcli device wifi connect '(your wifi network name/SSID)' password '(your wifi password)' ifname wlan0
+- connect to a wifi network; will reconnect to it on reboot:  
+`nmcli device wifi connect '(your wifi network name/SSID)' password '(your wifi password)' ifname wlan0`
 
-in our case with network called "Chipchestra" with password "jengajenga", it would be:
-nmcli device wifi connect 'Chipchestra' password 'jengajenga' ifname wlan0
+- in our case with network called "Chipchestra" with password "jengajenga", it would be:  
+`nmcli device wifi connect 'Chipchestra' password 'jengajenga' ifname wlan0`
 
 
 
