@@ -49,7 +49,7 @@ Use this to connect to your chip for the first time, before networking is setup:
 
 
 # Set up the hosts (i.e. the CHIPS):
-Edit the file called "hosts" to your new chip
+- Edit the file called "hosts" to your new chip
 ```
 [chipchestra]
 chip1 ansible_ssh_host=192.168.1.101 ansible_ssh_user=root ansible_ssh_pass=chip host_key_checking=false
@@ -59,17 +59,17 @@ This creates a "group" called `chipchestra` with two hosts called `chip1` and `c
 
 # Using Ansible Ad-Hoc Commands:
 
-Ping all servers in "Chipchestra" group:  
+- Ping all servers in "Chipchestra" group:  
 `ansible chipchestra -m ping`
 
-Execute shell command on all hosts:  
+- Execute shell command on all hosts:  
 `ansible chipchestra -s -m shell -a 'ls -l'`
 
-Use RSync to synchronize a folder on the controller computer with one on remote hosts:
+- Use RSync to synchronize a folder on the controller computer with one on remote hosts:
 ```
 ansible chipchestra -m synchronize -a "src=/Users/ali/Documents/Development/chip-party/chip-ansible/files/pd-patches dest=/samba-share/"
 ```
 
 # Using Ansible Playbooks
-Run a playbook from the controller computer:  
+- Run a playbook from the controller computer:  
 `ansible-playbook playbook.yml`
